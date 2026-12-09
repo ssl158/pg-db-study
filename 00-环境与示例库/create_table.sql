@@ -1,3 +1,4 @@
+-- 本套学习所需的数据表
 -- 建department表
 CREATE TABLE department (
     id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,

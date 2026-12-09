@@ -1,3 +1,4 @@
+-- 对数据表插入对应数据
 -- 插入 department 数据
 INSERT INTO
     department (name, parent_id)
